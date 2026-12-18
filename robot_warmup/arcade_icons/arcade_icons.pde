@@ -24,3 +24,9 @@ fill(0);
 triangle(ghostX-37,ghostY+70,ghostX-25,ghostY+55,ghostX-13,ghostY+70);
 triangle(ghostX-12,ghostY+70,ghostX,ghostY+55,ghostX+12,ghostY+70);
 triangle(ghostX+13,ghostY+70,ghostX+25,ghostY+55,ghostX+37,ghostY+70);
+
+//Power-up
+fill(255,0,0);
+ellipse(60,270,90,90);
+ellipse(130,270,90,90);
+triangle(19,290,95,380,171,290);
